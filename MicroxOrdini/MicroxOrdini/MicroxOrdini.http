@@ -1,0 +1,6 @@
+@MicroxOrdini_HostAddress = http://localhost:5144
+
+GET {{MicroxOrdini_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

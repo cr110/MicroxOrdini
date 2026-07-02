@@ -1,0 +1,17 @@
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.BusinessLogiclayer\bin\Debug\net8.0\Orders.BusinessLogicLayer.deps.json
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.BusinessLogiclayer\bin\Debug\net8.0\Orders.BusinessLogicLayer.dll
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.BusinessLogiclayer\bin\Debug\net8.0\Orders.BusinessLogicLayer.pdb
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.BusinessLogiclayer\bin\Debug\net8.0\Orders.SharedResources.dll
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.BusinessLogiclayer\bin\Debug\net8.0\Orders.SharedResources.pdb
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.BusinessLogiclayer\obj\Debug\net8.0\Orders.BusinessLogicLayer.csproj.AssemblyReference.cache
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.BusinessLogiclayer\obj\Debug\net8.0\Orders.BusinessLogicLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.BusinessLogiclayer\obj\Debug\net8.0\Orders.BusinessLogicLayer.AssemblyInfoInputs.cache
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.BusinessLogiclayer\obj\Debug\net8.0\Orders.BusinessLogicLayer.AssemblyInfo.cs
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.BusinessLogiclayer\obj\Debug\net8.0\Orders.BusinessLogicLayer.csproj.CoreCompileInputs.cache
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.BusinessLogiclayer\obj\Debug\net8.0\Orders.BusinessLogicLayer.dll
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.BusinessLogiclayer\obj\Debug\net8.0\refint\Orders.BusinessLogicLayer.dll
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.BusinessLogiclayer\obj\Debug\net8.0\Orders.BusinessLogicLayer.pdb
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.BusinessLogiclayer\obj\Debug\net8.0\ref\Orders.BusinessLogicLayer.dll
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.BusinessLogiclayer\obj\Debug\net8.0\Orders.B.BFF9C2BB.Up2Date
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.BusinessLogiclayer\bin\Debug\net8.0\Orders.DataAccessLayer.dll
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.BusinessLogiclayer\bin\Debug\net8.0\Orders.DataAccessLayer.pdb

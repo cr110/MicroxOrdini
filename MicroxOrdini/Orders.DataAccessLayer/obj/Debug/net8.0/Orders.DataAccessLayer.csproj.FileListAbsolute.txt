@@ -1,0 +1,14 @@
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.DataAccessLayer\bin\Debug\net8.0\Orders.DataAccessLayer.deps.json
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.DataAccessLayer\bin\Debug\net8.0\Orders.DataAccessLayer.dll
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.DataAccessLayer\bin\Debug\net8.0\Orders.DataAccessLayer.pdb
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.DataAccessLayer\obj\Debug\net8.0\Orders.DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.DataAccessLayer\obj\Debug\net8.0\Orders.DataAccessLayer.AssemblyInfoInputs.cache
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.DataAccessLayer\obj\Debug\net8.0\Orders.DataAccessLayer.AssemblyInfo.cs
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.DataAccessLayer\obj\Debug\net8.0\Orders.DataAccessLayer.csproj.CoreCompileInputs.cache
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.DataAccessLayer\obj\Debug\net8.0\Orders.DataAccessLayer.dll
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.DataAccessLayer\obj\Debug\net8.0\refint\Orders.DataAccessLayer.dll
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.DataAccessLayer\obj\Debug\net8.0\Orders.DataAccessLayer.pdb
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.DataAccessLayer\obj\Debug\net8.0\ref\Orders.DataAccessLayer.dll
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.DataAccessLayer\obj\Debug\net8.0\Orders.DataAccessLayer.csproj.AssemblyReference.cache
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.DataAccessLayer\bin\Debug\net8.0\Orders.DataAccessLayer.runtimeconfig.json
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.DataAccessLayer\obj\Debug\net8.0\Orders.DataAccessLayer.genruntimeconfig.cache

@@ -1,0 +1,11 @@
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.SharedResources\bin\Debug\net8.0\Orders.SharedResources.deps.json
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.SharedResources\bin\Debug\net8.0\Orders.SharedResources.dll
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.SharedResources\bin\Debug\net8.0\Orders.SharedResources.pdb
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.SharedResources\obj\Debug\net8.0\Orders.SharedResources.GeneratedMSBuildEditorConfig.editorconfig
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.SharedResources\obj\Debug\net8.0\Orders.SharedResources.AssemblyInfoInputs.cache
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.SharedResources\obj\Debug\net8.0\Orders.SharedResources.AssemblyInfo.cs
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.SharedResources\obj\Debug\net8.0\Orders.SharedResources.csproj.CoreCompileInputs.cache
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.SharedResources\obj\Debug\net8.0\Orders.SharedResources.dll
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.SharedResources\obj\Debug\net8.0\refint\Orders.SharedResources.dll
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.SharedResources\obj\Debug\net8.0\Orders.SharedResources.pdb
+D:\Progetti-Personali\MicroxOrdini\MicroxOrdini\Orders.SharedResources\obj\Debug\net8.0\ref\Orders.SharedResources.dll

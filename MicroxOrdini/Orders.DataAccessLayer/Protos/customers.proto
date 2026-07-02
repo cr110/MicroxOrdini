@@ -1,0 +1,19 @@
+﻿syntax = "proto3";
+import "google/protobuf/timestamp.proto";
+option csharp_namespace = "Customers.DataAccessLayer.Protos";
+
+service CustomerGrpc {
+  rpc TryToGetCustomerIdByEmail (CustomerIdSearchingByEmail) returns (CustomerModel);
+}
+
+message CustomerIdSearchingByEmail {
+  string email = 1;
+  string business_name = 2;
+  google.protobuf.Timestamp created_at = 3;
+  string vat_number = 4;
+}
+
+message CustomerModel {
+  string id = 1;
+  bool is_active = 2;
+}

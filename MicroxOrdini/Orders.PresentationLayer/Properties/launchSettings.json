@@ -1,0 +1,21 @@
+﻿{
+    "Logging": {
+        "LogLevel": {
+            "Default": "Information",
+            "Microsoft.AspNetCore": "Warning"
+        }
+    },
+    "AllowedHosts": "*",
+    "Kestrel": {
+        "Endpoints": {
+            "HttpApi": {
+                "Url": "https://localhost:5000",
+                "Protocols": "Http1"
+            },
+            "GrpcRaw": {
+                "Url": "https://localhost:5001",
+                "Protocols": "Http2"
+            }
+        }
+    }
+}
